@@ -1,0 +1,8 @@
+.env
+*.log
+node_modules/
+dist/
+coverage/
+.tools/
+.superpowers/
+.vs/
